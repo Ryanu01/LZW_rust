@@ -1,6 +1,7 @@
 [package]
-name = "LZW"
+name = "lzw"
 version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+gif = "0.14.2"
