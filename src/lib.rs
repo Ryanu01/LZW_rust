@@ -3,7 +3,7 @@ use std::collections::HashMap;
 pub fn lzw_encode(input: &[u8]) -> Vec<u32> {
     // first we need to seed the
     // dictionary
-
+    //test
     let mut dict: HashMap<Vec<u8>, u32> = HashMap::new();
     for b in 0u32..=255 {
         dict.insert(vec![b as u8], b);
@@ -63,7 +63,7 @@ pub fn lzw_decode(codes: &[u32]) -> Vec<u8> {
         };
 
         output.extend_from_slice(&entry);
-        // Add prev + first byte of entry to dictionary
+        // Add prev + first byte of entry to dictionary let mut new_entry = prev.clone(); new_entry.push(entry[0]);
         let mut new_entry = prev.clone();
         new_entry.push(entry[0]);
         dict.push(new_entry);
